@@ -6,7 +6,7 @@ As a brief overview, this is what the `CLPM` software does:
 
 * __Input__: `CLPM` takes in input an edgelist where the generic row (t,i,j) indicates that node i and node j had an instantaneous interaction at time t.
 
-* *Output*: `CLPM` returns the locations of the nodes at each point in time.
+* __Output__: `CLPM` returns the locations of the nodes at each point in time.
 
 This software can be used to reconstruct latent space visualizations of dynamic networks of instantaneous interactions. 
 
