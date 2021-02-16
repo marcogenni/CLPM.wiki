@@ -53,8 +53,3 @@ If the projection model is fitted, the nodes are constrained in the first quadra
 
 If the distance model is fitted, the latent positions of nodes are unconstrained, within the real plane. For the distance model, nodes that are close to each other tend to interact more often than nodes that are located far apart.
 
-
-### Algorithm details
-
-The algorithm relies on pytorch to minimise a negative (penalized) log-likelihood function. The user must choose the number of epochs for the optimization, as well as a parameter defining the rate of change for a variable learning rate. Several restarts are advised to select good optimization parameters and to avoid local optima.
-
