@@ -7,6 +7,6 @@ You can use the links to navigate to the various pages, containing both indicati
 
 * [Dr. Marco Corneli](mailto:marcogenni@gmail.com) (Université Côte d'Azur, France)
 
-* Dr. Riccardo Rastelli (University College Dublin, Ireland)
+* [Dr. Riccardo Rastelli](mailto:riccardo.rastelli@ucd.ie) (University College Dublin, Ireland)
 
 -- LICENSE STATEMENT NEEDED HERE --
