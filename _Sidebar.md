@@ -11,6 +11,6 @@
 
 ### [Example 2: artificial data](Example-2-on-artificial-data)
 
-### [Example 3: reality mining dataset](Example-3-on-reality-mining-dataset)
+### [Example 3: reality mining](Example-3-on-reality-mining-dataset)
 
-### [Example 4: London bikes dataset](Example-4-on-London-bikes-dataset)
+### [Example 4: London bikes](Example-4-on-London-bikes-dataset)
