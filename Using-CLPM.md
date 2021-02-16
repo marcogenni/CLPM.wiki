@@ -1,3 +1,5 @@
+This page provides technical details on how the algorithm should be used.
+
 # Input
 
 ### Edgelist
