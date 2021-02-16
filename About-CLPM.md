@@ -4,7 +4,7 @@ This software accompanies the paper -- insert link here --
 
 As a brief overview, this is what the `CLPM` software does:
 
-* *Input*: `CLPM` takes in input an edgelist where the generic row (t,i,j) indicates that node i and node j had an instantaneous interaction at time t.
+* __Input__: `CLPM` takes in input an edgelist where the generic row (t,i,j) indicates that node i and node j had an instantaneous interaction at time t.
 
 * *Output*: `CLPM` returns the locations of the nodes at each point in time.
 
