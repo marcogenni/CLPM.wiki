@@ -1,11 +1,14 @@
-CLPM is a python tool that can be used to model and visualize dynamic networks. 
+`CLPM` is a python tool that can be used to model and visualize dynamic networks. 
 
 This software accompanies the paper -- insert link here --
 
-As a brief overview, this is what the CLPM software does:
-* Input: CLPM takes in input an edgelist where the generic row (t,i,j) indicates that node i and node j had an instantaneous interaction at time t.
-* Output: CLPM returns the locations of the nodes at each point in time.
+As a brief overview, this is what the `CLPM` software does:
 
-This software can be used to reconstruct latent space visualizations of dynamic networks of instantaneous interactions.
+* *Input*: `CLPM` takes in input an edgelist where the generic row (t,i,j) indicates that node i and node j had an instantaneous interaction at time t.
 
-Examples of dynamic network data includes proximity networks, email networks, transportation networks.
+* *Output*: `CLPM` returns the locations of the nodes at each point in time.
+
+This software can be used to reconstruct latent space visualizations of dynamic networks of instantaneous interactions. 
+
+Examples of dynamic network data includes proximity networks, email networks, transportation networks. Interactions between any two entities are assumed to be instantaneous, and they can happen at any point in time.
+
