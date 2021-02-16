@@ -6,9 +6,9 @@ The _statistical model_ assumes that the nodes of the network move along straigh
 
 Conditionally on the positions and trajectories of the nodes in the latent space, the interaction data is created. There are two mechanisms that are considered:
 
-* *Projection model*: the rate of interaction between two nodes is determined by the _dot product_ of their positions, at each time. A large dot product value gives frequent interactions. In this model, the latent positions are constrained to the first quadrant of the space.
+* __Projection model__: the rate of interaction between two nodes is determined by the _dot product_ of their positions, at each time. A large dot product value gives frequent interactions. In this model, the latent positions are constrained to the first quadrant of the space.
 
-* *Distance model*: the rate of interaction between two nodes is determined by the _Euclidean distance_ between their positions, at each time. A small distance gives frequent interactions, whereas nodes located far apart from each other will not interact as much.
+* __Distance model__: the rate of interaction between two nodes is determined by the _Euclidean distance_ between their positions, at each time. A small distance gives frequent interactions, whereas nodes located far apart from each other will not interact as much.
 
 Both models include a intercept term.
 
