@@ -5,6 +5,8 @@ You can use the links to navigate to the various pages, containing both indicati
 
 `CLPM` is created and maintained by 
 
-* [Dr. Marco Corneli](mailto:marcogenni@gmail.com) (University of Nice)
+* [Dr. Marco Corneli](mailto:marcogenni@gmail.com) (Université Côte d'Azur, France)
 
 * Dr. Riccardo Rastelli (University College Dublin, Ireland)
+
+-- LICENSE STATEMENT NEEDED HERE --
