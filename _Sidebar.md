@@ -13,4 +13,4 @@
 
 [Example 3: reality mining dataset](Example-3:-reality-mining-dataset)
 
-[Example 4: London bikes dataset](Example-4:-London-bikes-dataset)
+[Example 4: London bikes dataset](Example-4:-London's-bikes-dataset)
