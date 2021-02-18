@@ -16,7 +16,7 @@ The distance model returns this visualization:
 
 [[/CLPM/sim1a.png]]
 
-![image_sim1a](https://drive.google.com/file/d/1MvBE0TJ_79O9ozzXyYswgp57YzcmsH0n/view?usp=sharing)
+![image_sim1a](https://drive.google.com/uc?export=view&id=1MvBE0TJ_79O9ozzXyYswgp57YzcmsH0n)
 
 [![video_sim1a](https://drive.google.com/file/d/1MvBE0TJ_79O9ozzXyYswgp57YzcmsH0n/view?usp=sharing)](https://drive.google.com/file/d/1gITmcoMtyo5jt_e75QKr-RCfT46MLDHD/view?usp=sharing)
 
