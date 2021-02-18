@@ -13,9 +13,7 @@ The time interval is partitioned into 4 sub-interval of the same time-length.
 In all time intervals, the first node is a hub, meaning that it has high rates of interactions towards all other nodes.
 
 The distance model returns this visualization:
-
 ![Results](/CLPM/sim1a.png)
-
 [![Results](https://drive.google.com/file/d/1MvBE0TJ_79O9ozzXyYswgp57YzcmsH0n/view?usp=sharing)](https://drive.google.com/file/d/1gITmcoMtyo5jt_e75QKr-RCfT46MLDHD/view?usp=sharing)
 
 In the video, we see that the presence of communities tends to cluster the points. The hub of the network is always located at the center of the space.
