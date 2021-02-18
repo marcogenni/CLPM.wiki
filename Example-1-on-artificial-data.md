@@ -14,6 +14,8 @@ In all time intervals, the first node is a hub, meaning that it has high rates o
 
 The distance model returns this visualization:
 
+[[/CLPM/sim1a.png]]
+
 ![image_sim1a](https://drive.google.com/file/d/1MvBE0TJ_79O9ozzXyYswgp57YzcmsH0n/view?usp=sharing)
 
 [![video_sim1a](https://drive.google.com/file/d/1MvBE0TJ_79O9ozzXyYswgp57YzcmsH0n/view?usp=sharing)](https://drive.google.com/file/d/1gITmcoMtyo5jt_e75QKr-RCfT46MLDHD/view?usp=sharing)
