@@ -4,13 +4,13 @@ The time interval is partitioned into 4 sub-interval of the same time-length.
 
 1 - In the first interval, all nodes behave in the same way, and the rate of interactions is set to a low value for all nodes.
 
-2 - In the second time interval, the nodes are divided into four communities. Interaction rates are higher between nodes that belong to the same community, and lower between nodes that belong to different communities.
+2 - In the second time interval, the nodes are divided into three communities. Interaction rates are higher between nodes that belong to the same community, and lower between nodes that belong to different communities.
 
-3 - In the third interval, the nodes are re-shuffled into three communities.
+3 - In the third interval, the nodes are re-shuffled into two communities.
 
 4 - In the fourth interval, communities disappear and the framework is the same as in the first time interval.
 
-In all time intervals, the first node is a hub, meaning that it has high rates of interactions towards all other nodes.
+In all time intervals, the first node is a hub, meaning that it has high rates of interactions towards all other nodes (??).
 
 The distance model returns this visualization:
 
