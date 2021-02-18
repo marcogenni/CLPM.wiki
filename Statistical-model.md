@@ -10,10 +10,10 @@ Conditionally on the positions and trajectories of the nodes in the latent space
 
 * __Distance model__: the rate of interaction between two nodes is determined by the _Euclidean distance_ between their positions, at each time. A small distance gives frequent interactions, whereas nodes located far apart from each other will not interact as much.
 
-Both models include a intercept term.
+Both models include an _intercept term_.
 
 
 # Inference
 
-The algorithm infers the latent positions and trajectories of the nodes from the list of all interactions. The algorithm is completely written in Python and uses the library Pytorch to perform _stochastic gradient descent_ on a penalized negative log-likelihood function.
+The algorithm infers the latent positions and trajectories of the nodes from the list of all interactions. The algorithm is completely written in Python and uses the library Pytorch to perform _stochastic gradient descent_ on a _penalized negative log-likelihood function_.
 
