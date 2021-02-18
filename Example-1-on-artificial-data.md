@@ -14,8 +14,8 @@ In all time intervals, the first node is a hub, meaning that it has high rates o
 
 The distance model returns this visualization:
 
-![Results](https://drive.google.com/file/d/1MvBE0TJ_79O9ozzXyYswgp57YzcmsH0n/view?usp=sharing)
-![](https://drive.google.com/file/d/1MvBE0TJ_79O9ozzXyYswgp57YzcmsH0n/view?usp=sharing)
-[![Results](https://drive.google.com/file/d/1MvBE0TJ_79O9ozzXyYswgp57YzcmsH0n/view)](https://drive.google.com/file/d/1gITmcoMtyo5jt_e75QKr-RCfT46MLDHD/view?usp=sharing)
+![image_sim1a](https://drive.google.com/file/d/1MvBE0TJ_79O9ozzXyYswgp57YzcmsH0n/view?usp=sharing)
+
+[![video_sim1a](https://drive.google.com/file/d/1MvBE0TJ_79O9ozzXyYswgp57YzcmsH0n/view?usp=sharing)](https://drive.google.com/file/d/1gITmcoMtyo5jt_e75QKr-RCfT46MLDHD/view?usp=sharing)
 
 In the video, we see that the presence of communities tends to cluster the points. The hub of the network is always located at the center of the space.
