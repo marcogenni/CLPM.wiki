@@ -27,6 +27,10 @@ The package also takes in input a vector of changepoints. This vector can be cho
 
 * The number of changepoints, however, is user-defined. A higher number of changepoints will give more flexibility to the trajectory of the nodes, but it will also increase computing times.
 
+### Initialization
+
+The latent positions and intercept term must be initialized and passed to the algorithm.
+
 
 ### Other comments on format
 
