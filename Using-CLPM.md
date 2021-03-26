@@ -1,5 +1,17 @@
 This page provides technical details on how the algorithm should be used.
 
+# Model fit function
+The function to call to fit a model is
+```{phyton}
+ClpmFit(epochs, 
+            n_changepoints, 
+            model_type = 'distance',
+            penalty = 10.,
+            lr_Z = 1e-3, 
+            lr_beta = 1e-7, 
+            device = 'cpu')
+```
+
 # Input
 
 ### Edgelist
