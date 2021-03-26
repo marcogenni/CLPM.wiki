@@ -1,19 +1,26 @@
-In this page we provide a demonstration of the methodology on artificial data. We study the interactions within a group of 60 nodes.
+# Example 1
 
-The time interval is partitioned into 4 sub-interval of the same time-length.
+# Example 2
 
-1 - In the first interval, all nodes behave in the same way, and the rate of interactions is set to a low value for all nodes.
+We study the interactions within a group of 60 nodes.
 
-2 - In the second time interval, the nodes are divided into three communities. Interaction rates are higher between nodes that belong to the same community, and lower between nodes that belong to different communities.
+The time interval is partitioned into 4 sub-intervals of 10 seconds each.
 
-3 - In the third interval, the nodes are re-shuffled into two communities.
+1 - In the first interval, all nodes behave in the same way, and the rate of interactions is set to 1 for all pairs of nodes.
+
+2 - In the second time interval, the nodes are divided into three communities. The interaction rate is 10 between two nodes that belong to the first community, it is 5 between two nodes that belong to the second community, and it is 1 if the two nodes belong to the third community or if they belong to any two different communities.
+
+3 - In the third interval, the third community is split in half. Half joins the first community, the other half joins the second community. Now we have two communities with both rates equal to 5.
 
 4 - In the fourth interval, communities disappear and the framework is the same as in the first time interval.
 
-In all time intervals, the first node is a hub, meaning that it has high rates of interactions towards all other nodes (??).
+In all time intervals, the first node is a hub, meaning that it has high rates of interactions towards all other nodes. The last node is isolated, in that it has low rate of interactions towards all other nodes.
 
-The distance model returns this visualization:
+Visualization of the projection `CLPM`:
 
 [![video_sim1a](https://drive.google.com/uc?export=view&id=1MvBE0TJ_79O9ozzXyYswgp57YzcmsH0n)](https://drive.google.com/file/d/1gITmcoMtyo5jt_e75QKr-RCfT46MLDHD/view?usp=sharing)
 
-In the video, we see that the presence of communities tends to cluster the points. The hub of the network is always located at the center of the space.
+Visualization of the distance `CLPM`:
+
+[![video_sim1a](https://drive.google.com/uc?export=view&id=1MvBE0TJ_79O9ozzXyYswgp57YzcmsH0n)](https://drive.google.com/file/d/1gITmcoMtyo5jt_e75QKr-RCfT46MLDHD/view?usp=sharing)
+
