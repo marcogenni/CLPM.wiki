@@ -4,9 +4,9 @@ This software accompanies the paper -- insert link here --
 
 As a brief overview, this is what the `CLPM` software does:
 
-* __Input__: `CLPM` takes in input an edgelist where the generic row (t, i, j) indicates that node i and node j had an _instantaneous interaction_ at time t.
+* __Input__: `CLPM` takes in input a list of interactions between N nodes, where the generic entry in the list is a triplet (t, i, j) indicating that node i and node j had an _instantaneous interaction_ at time t.
 
-* __Output__: `CLPM` returns **the locations** of the nodes at each point in time.
+* __Output__: `CLPM` returns **the trajectories** of the nodes on a plane, at each point in time.
 
 This software can be used to reconstruct _latent space visualizations of dynamic networks_ of instantaneous interactions. 
 
