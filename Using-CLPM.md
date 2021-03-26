@@ -2,8 +2,8 @@ This page provides technical details on how the algorithm should be used.
 
 # Model fit function
 
-The function to call to fit a model is
-```{phyton}
+The function to call to fit a model is:
+```{python}
 ClpmFit(epochs, n_changepoints, model_type = 'distance', penalty = 10., lr_Z = 1e-3, lr_beta = 1e-7, device = 'cpu')
 ```
  - `epochs` the number of iterations in the gradient ascent procedure.
@@ -26,7 +26,7 @@ The function automatically writes all the relevant __output__ in a folder named 
 
 To create the video, use:
 
-```
+```{python}
 ClpmPlot(model_type = 'distance', period = 1, frames_btw = 5, ...)
 ```
 
@@ -39,9 +39,9 @@ The other parameters are aesthetics and can be checked from the code itself.
 The function reads the model output directly from the relevant folders.
 
 
-## Some additional notes
+# Some additional notes
 
-### Edgelist
+## Edgelist
 
 `CLPM` reads the edgelist from the working folder. The generic row of this csv file is (t, i, j):
 
@@ -59,6 +59,6 @@ Interactions are undirected and are assumed to be instantaneous.
 
 * The data should be provided in Python format, i.e. _indexing starts from zero_.
 
-### Change points
+## Change points
 
 These are equally spaced points in time that correspond to the moments when all the nodes may change direction and speed. A higher number of changepoints will give more flexibility to the trajectory of the nodes, but it will also increase computing times.
