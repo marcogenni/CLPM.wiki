@@ -1,6 +1,6 @@
-# Example 1
+In these three examples below, we use three different generative mechanisms to create artificial interaction data. Then, we run `CLPM` on each of these datasets to visualize the interaction datasets in a latent space.
 
-# Example 2
+# Example 1
 
 We study the interactions within a group of 60 nodes.
 
@@ -24,3 +24,26 @@ Visualization of the distance `CLPM`:
 
 [![video_sim1a](https://drive.google.com/uc?export=view&id=1MvBE0TJ_79O9ozzXyYswgp57YzcmsH0n)](https://drive.google.com/file/d/1gITmcoMtyo5jt_e75QKr-RCfT46MLDHD/view?usp=sharing)
 
+# Example 2
+
+In the second example, we use again a community structure. In this case, we have two communities at all times. The interaction rate between two nodes that belong to the same community increases over time, so the community presence gets stronger over time. Also, halfway through the simulation, a node is transferred from community to the other.
+
+Visualization of the projection `CLPM`:
+
+[![video_sim1a](https://drive.google.com/uc?export=view&id=1MvBE0TJ_79O9ozzXyYswgp57YzcmsH0n)](https://drive.google.com/file/d/1gITmcoMtyo5jt_e75QKr-RCfT46MLDHD/view?usp=sharing)
+
+Visualization of the distance `CLPM`:
+
+[![video_sim1a](https://drive.google.com/uc?export=view&id=1MvBE0TJ_79O9ozzXyYswgp57YzcmsH0n)](https://drive.google.com/file/d/1gITmcoMtyo5jt_e75QKr-RCfT46MLDHD/view?usp=sharing)
+
+# Example 3
+
+In this example, the interaction data is created according to the distance `CLPM` itself. The nodes are initially forming a ring centered in zero, with radius one. They individually move towards the centre at the same constant speed. They reach the center after 5 seconds, and then they move backwards in the same fashion, reaching their initial positions after 5 more seconds.
+
+Visualization of the projection `CLPM`:
+
+[![video_sim1a](https://drive.google.com/uc?export=view&id=1MvBE0TJ_79O9ozzXyYswgp57YzcmsH0n)](https://drive.google.com/file/d/1gITmcoMtyo5jt_e75QKr-RCfT46MLDHD/view?usp=sharing)
+
+Visualization of the distance `CLPM`:
+
+[![video_sim1a](https://drive.google.com/uc?export=view&id=1MvBE0TJ_79O9ozzXyYswgp57YzcmsH0n)](https://drive.google.com/file/d/1gITmcoMtyo5jt_e75QKr-RCfT46MLDHD/view?usp=sharing)
