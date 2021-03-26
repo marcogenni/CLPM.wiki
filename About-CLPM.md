@@ -10,5 +10,5 @@ As a brief overview, this is what the `CLPM` software does:
 
 This software can be used to reconstruct _latent space visualizations of dynamic networks_ of instantaneous interactions. 
 
-Examples of dynamic network data includes proximity networks, email networks, transportation networks. Interactions between any two entities are assumed to be instantaneous, and they can happen at any point in time.
+Examples of dynamic network data includes text message networks, email networks, proximity networks, transportation networks, brain connectome networks. Interactions between any two entities are assumed to be instantaneous, and they can happen at any point in time.
 
