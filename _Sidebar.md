@@ -13,4 +13,4 @@
 
 ### [Reality mining dataset](Example-3-on-reality-mining-dataset)
 
-### [London bikes dataset](Example-4-on-London-bikes-dataset)
+### [London bikes dataset](Demonstration-on-a-network-of-bike-hires-in-London)
