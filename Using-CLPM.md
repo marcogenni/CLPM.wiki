@@ -2,7 +2,7 @@ This page provides technical details on how the algorithm should be used.
 
 # Model fit function
 
-The function to call to fit a model is:
+The function that is called to fit a model is:
 ```{python}
 ClpmFit(epochs, n_changepoints, model_type = 'distance', penalty = 10., lr_Z = 1e-3, lr_beta = 1e-7, device = 'cpu')
 ```
@@ -24,7 +24,7 @@ The function automatically writes all the relevant __output__ in a folder named 
 
 # Plotting function
 
-To create the video, use:
+The function that is called to create a video animation of the trajectories is:
 
 ```{python}
 ClpmPlot(model_type = 'distance', period = 1, frames_btw = 5, ...)
