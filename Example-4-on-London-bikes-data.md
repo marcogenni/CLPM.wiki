@@ -1,1 +1,0 @@
-In this page we provide a demonstration of the methodology on a dataset of bike hires in London.
