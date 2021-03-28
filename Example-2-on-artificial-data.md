@@ -1,1 +1,0 @@
-In this page we provide a demonstration on artificial data.
