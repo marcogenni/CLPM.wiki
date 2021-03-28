@@ -1,6 +1,4 @@
 
-### [Home](Home)
-
 ### [About `CLPM`](About-CLPM)
 
 ### [Statistical model](Statistical-model)
