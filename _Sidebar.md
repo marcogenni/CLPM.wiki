@@ -7,7 +7,7 @@
 
 ### [Using `CLPM`](Using-CLPM)
 
-### [Simulated data examples](Example-1-on-artificial-data)
+### [Simulated data examples](Demonstrations-on-artificial-datasets)
 
 ### [ACM Hypertext 2009 dataset](Demonstration-on-the-ACM-Hypertext-2009-conference-dataset)
 
