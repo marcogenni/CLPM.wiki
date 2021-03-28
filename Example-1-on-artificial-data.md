@@ -4,7 +4,7 @@ In these three examples below, we use three different generative mechanisms to c
 
 We study the interactions within a group of 60 nodes.
 
-The time interval is partitioned into 4 sub-intervals of 10 seconds each.
+The time interval is partitioned into 4 _sub-intervals_ of 10 seconds each.
 
 1 - In the first interval, all nodes behave in the same way, and the rate of interactions is set to 1 for all pairs of nodes.
 
@@ -14,7 +14,7 @@ The time interval is partitioned into 4 sub-intervals of 10 seconds each.
 
 4 - In the fourth interval, communities disappear and the framework is the same as in the first time interval.
 
-In all time intervals, the first node is a hub, meaning that it has high rates of interactions towards all other nodes. The last node is isolated, in that it has low rate of interactions towards all other nodes.
+In all time intervals, the first node is a **hub**, meaning that it has high rates of interactions towards all other nodes. The last node is **isolated**, in that it has low rate of interactions towards all other nodes.
 
 | Visualization of the projection `CLPM`: | Visualization of the distance `CLPM`: |
 | -------------- | -------------- |
@@ -22,7 +22,7 @@ In all time intervals, the first node is a hub, meaning that it has high rates o
 
 # Example 2
 
-In the second example, we use again a community structure. In this case, we have two communities at all times. The interaction rate between two nodes that belong to the same community increases over time, so the community presence gets stronger over time. Also, halfway through the simulation, a node is transferred from community to the other.
+In the second example, we use again a **community structure**. In this case, we have two communities at all times. The interaction rate between two nodes that belong to the same community _increases_ _over time_, so the community presence gets more cohesive over time. Also, halfway through the simulation, a node is transferred from one community to the other.
 
 | Visualization of the projection `CLPM`: | Visualization of the distance `CLPM`: |
 | -------------- | -------------- |
@@ -30,7 +30,7 @@ In the second example, we use again a community structure. In this case, we have
 
 # Example 3
 
-In this example, the interaction data is created according to the distance `CLPM` itself. The nodes are initially forming a ring centered in zero, with radius one. They individually move towards the centre at the same constant speed. They reach the center after 5 seconds, and then they move backwards in the same fashion, reaching their initial positions after 5 more seconds.
+In this example, the interaction data is created according to the distance `CLPM` itself. The nodes are initially forming a _ring_ centered in zero, with radius one. They individually move towards the center at the same constant speed. They reach the center after 5 seconds, and then they move backwards in the same fashion, reaching their initial positions after 5 more seconds.
 
 | Visualization of the projection `CLPM`: | Visualization of the distance `CLPM`: |
 | -------------- | -------------- |
