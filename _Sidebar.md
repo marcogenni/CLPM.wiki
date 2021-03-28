@@ -9,7 +9,7 @@
 
 ### [Simulated data examples](Example-1-on-artificial-data)
 
-### [ACM Hypertext 2009 dataset](Example-2-on-acm-dataset)
+### [ACM Hypertext 2009 dataset](Demonstration-on-the-ACM-Hypertext-2009-conference-dataset)
 
 ### [Reality mining dataset](Demonstration-on-the-MIT-Reality-Mining-dataset-of-students'-interactions)
 
