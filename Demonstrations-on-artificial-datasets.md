@@ -18,7 +18,7 @@ In all time intervals, the first node is a **hub**, meaning that it has high rat
 
 | Visualization of the projection `CLPM`: | Visualization of the distance `CLPM`: |
 | -------------- | -------------- |
-| [![video_sim1a](https://drive.google.com/uc?export=view&id=1MvBE0TJ_79O9ozzXyYswgp57YzcmsH0n)](https://drive.google.com/file/d/1gITmcoMtyo5jt_e75QKr-RCfT46MLDHD/view?usp=sharing) | [![video_sim1a](https://drive.google.com/uc?export=view&id=1MvBE0TJ_79O9ozzXyYswgp57YzcmsH0n)](https://drive.google.com/file/d/1gITmcoMtyo5jt_e75QKr-RCfT46MLDHD/view?usp=sharing) |
+| [![video_sim1_proj](https://drive.google.com/uc?export=view&id=1e4QeYTHerUfn027GgTmV5NEcocLWSc8F)](https://drive.google.com/file/d/1Y84ck6pnosFAEeAT4VXz9zOTSRHU9bQH/view?usp=sharing) | [![video_sim1_dist](https://drive.google.com/uc?export=view&id=1ltDcNNktG7UCmz_DIPHRKOPx2KF37hst)](https://drive.google.com/file/d/1D86HwttXcCN7xyOtrhDNZqxii0BrrQ8o/view?usp=sharing) |
 
 # Example 2
 
