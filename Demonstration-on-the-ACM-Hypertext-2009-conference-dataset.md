@@ -7,6 +7,5 @@ We study the interactions that took place in the first day. The main events of t
 - the lunch break at around 2pm;
 - a wine reception between 6pm and 7pm.
 
-| Visualization of the projection `CLPM`: | Visualization of the distance `CLPM`: |
-| -------------- | -------------- |
-| [![video_sim1a](https://drive.google.com/uc?export=view&id=1MvBE0TJ_79O9ozzXyYswgp57YzcmsH0n)](https://drive.google.com/file/d/1gITmcoMtyo5jt_e75QKr-RCfT46MLDHD/view?usp=sharing) | [![video_sim1a](https://drive.google.com/uc?export=view&id=1MvBE0TJ_79O9ozzXyYswgp57YzcmsH0n)](https://drive.google.com/file/d/1gITmcoMtyo5jt_e75QKr-RCfT46MLDHD/view?usp=sharing) |
+Visualization of the distance `CLPM`:
+[![video_sim1a](https://drive.google.com/uc?export=view&id=1M-NxoPS0jFSbRgaiK7P17rRKQzl7N_bN)](https://drive.google.com/file/d/1hZ5vOv2Ew4Zqn8Xb4I-hpG6FCcafaBGf/view?usp=sharing)
