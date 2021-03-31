@@ -8,4 +8,4 @@ The time period includes the December break, as well as a number of intense acad
 
 Visualization of the distance `CLPM`:
 
-[![video_app_mit](https://drive.google.com/uc?export=view&id=1qHOK_cIbDsKToKgDrMOQlOFoopVMXpjH)](https://drive.google.com/file/d/11zGvqxfVEW_OY1Cz_Idlj5wcGTJDWMiI/view?usp=sharing)
+[![video_app_mit](https://drive.google.com/uc?export=view&id=1KnVwpY-FcjicLoA1qY2pr11L8lnQRUmF)](https://drive.google.com/file/d/1EvLgCdsUStcSe6pPjeBVolTpYFsRiCMX/view?usp=sharing)
