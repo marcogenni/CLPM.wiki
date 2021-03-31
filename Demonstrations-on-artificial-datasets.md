@@ -26,7 +26,7 @@ In the second example, we use again a **community structure**. In this case, we 
 
 | Visualization of the projection `CLPM`: | Visualization of the distance `CLPM`: |
 | -------------- | -------------- |
-| [![video_sim1a](https://drive.google.com/uc?export=view&id=1MvBE0TJ_79O9ozzXyYswgp57YzcmsH0n)](https://drive.google.com/file/d/1gITmcoMtyo5jt_e75QKr-RCfT46MLDHD/view?usp=sharing) | [![video_sim1a](https://drive.google.com/uc?export=view&id=1MvBE0TJ_79O9ozzXyYswgp57YzcmsH0n)](https://drive.google.com/file/d/1gITmcoMtyo5jt_e75QKr-RCfT46MLDHD/view?usp=sharing) |
+| [![video_sim1a](https://drive.google.com/uc?export=view&id=1eH3VJqw4CIlzuqt8VYFY4BVGiR5MQbnR)](https://drive.google.com/file/d/1HenL9C-ESC6FxU0yILgtlwld71LFhInR/view?usp=sharing) | [![video_sim1a](https://drive.google.com/uc?export=view&id=1cE3EkXdInj7WQ-jhgqOeY6hsUAkEDOjo)](https://drive.google.com/file/d/1OB-JNNjLoi4C7iVPTJWWYlwNK_lHo1nR/view?usp=sharing) |
 
 # Example 3
 
@@ -34,4 +34,4 @@ In this example, the interaction data is created according to the distance `CLPM
 
 | Visualization of the projection `CLPM`: | Visualization of the distance `CLPM`: |
 | -------------- | -------------- |
-| [![video_sim1a](https://drive.google.com/uc?export=view&id=1MvBE0TJ_79O9ozzXyYswgp57YzcmsH0n)](https://drive.google.com/file/d/1gITmcoMtyo5jt_e75QKr-RCfT46MLDHD/view?usp=sharing) | [![video_sim1a](https://drive.google.com/uc?export=view&id=1MvBE0TJ_79O9ozzXyYswgp57YzcmsH0n)](https://drive.google.com/file/d/1gITmcoMtyo5jt_e75QKr-RCfT46MLDHD/view?usp=sharing) |
+| [![video_sim1a](https://drive.google.com/uc?export=view&id=12pVbT2jpyPA_n2SLFy9XuF22pUgY2dOm)](https://drive.google.com/file/d/1DnaZKlmqlxvpB5lBy3PfrayjnXzoaSaX/view?usp=sharing) | [![video_sim1a](https://drive.google.com/uc?export=view&id=1zOsCWaRoheXzsBuETIpzR7VavxFmiDce)](https://drive.google.com/file/d/1aNItzwzAJ_e4S9_dwvdU_kZzll9kTVGF/view?usp=sharing) |
