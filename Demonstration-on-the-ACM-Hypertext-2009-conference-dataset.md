@@ -9,4 +9,4 @@ We study the interactions that took place in the first day. The main events of t
 
 Visualization of the distance `CLPM`:
 
-[![video_sim1a](https://drive.google.com/uc?export=view&id=1M-NxoPS0jFSbRgaiK7P17rRKQzl7N_bN)](https://drive.google.com/file/d/1hZ5vOv2Ew4Zqn8Xb4I-hpG6FCcafaBGf/view?usp=sharing)
+[![video_acm_dist](https://drive.google.com/uc?export=view&id=1M-NxoPS0jFSbRgaiK7P17rRKQzl7N_bN)](https://drive.google.com/file/d/1hZ5vOv2Ew4Zqn8Xb4I-hpG6FCcafaBGf/view?usp=sharing)
