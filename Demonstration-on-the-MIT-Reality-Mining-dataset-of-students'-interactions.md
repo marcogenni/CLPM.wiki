@@ -6,6 +6,6 @@ In this application the interactions take place over a very extended period of t
 
 The time period includes the December break, as well as a number of intense academic periods in correspondence of deadlines and other relevant activities.
 
-| Visualization of the projection `CLPM`: | Visualization of the distance `CLPM`: |
-| -------------- | -------------- |
-| [![video_sim1a](https://drive.google.com/uc?export=view&id=1MvBE0TJ_79O9ozzXyYswgp57YzcmsH0n)](https://drive.google.com/file/d/1gITmcoMtyo5jt_e75QKr-RCfT46MLDHD/view?usp=sharing) | [![video_sim1a](https://drive.google.com/uc?export=view&id=1MvBE0TJ_79O9ozzXyYswgp57YzcmsH0n)](https://drive.google.com/file/d/1gITmcoMtyo5jt_e75QKr-RCfT46MLDHD/view?usp=sharing) |
+Visualization of the distance `CLPM`:
+
+[![video_app_mit](https://drive.google.com/uc?export=view&id=1qHOK_cIbDsKToKgDrMOQlOFoopVMXpjH)](https://drive.google.com/file/d/11zGvqxfVEW_OY1Cz_Idlj5wcGTJDWMiI/view?usp=sharing)
