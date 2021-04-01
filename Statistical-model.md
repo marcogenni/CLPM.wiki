@@ -1,4 +1,4 @@
-You can find below a very brief overview of the original statistical model that `CLPM` uses. A more detailed exposition of the technical aspects can be found in -- insert link here --
+You can find below a very brief overview of the original statistical model that `CLPM` uses. A more detailed exposition of the technical aspects can be found in http://arxiv.org/abs/2103.17146
 
 # Generative process for the interaction data
 
