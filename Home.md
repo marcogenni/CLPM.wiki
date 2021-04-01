@@ -6,7 +6,7 @@
 
 `CLPM` is a Python tool that can be used to model and visualize **dynamic networks**. 
 
-This software accompanies the paper -- insert link here --
+This software accompanies the paper http://arxiv.org/abs/2103.17146
 
 As a brief overview, this is what the `CLPM` software does:
 
