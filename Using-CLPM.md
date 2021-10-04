@@ -1,24 +1,37 @@
 This page provides technical details on how the algorithm should be used.
 
-# Model fit function
+# Class CLPM
 
-The function that is called to fit a model is:
+The object of class CLPM can be defined as follows:
 ```{python}
-ClpmFit(epochs, n_changepoints, model_type = 'distance', penalty = 10., lr_Z = 1e-3, lr_beta = 1e-7, device = 'cpu')
+network = NetworkCLPM(edge_list, verbose=True, device='cpu')
+model = ModelCLPM(network, n_change_points, model_type, penalty, verbose)
 ```
- - `epochs` the number of iterations in the gradient ascent procedure.
+ - `edge_list` is the list of timestamped interactions.
 
  - `n_changepoints` number of points in time when the nodes' directions and speed are allowed to change.
 
  - `model_type` can be `'distance'` for the distance model, or `'projection'` for the projection model.
 
  - `penalty` a nonnegative value. Higher values will ensure that nodes tend to move as little as possible.
-
- - `lr_Z` and `lr_beta` are the learning rates for the positions parameters and for the intercept, respectively.
+ 
+ - `verbose` whether to print messages to the console.
 
  - `device` can be set to `'cuda'`, if available.
 
-The function expects a file named `'edgelist.csv'` in the working folder, and it uses this as the list of instantaneous interactions.
+# Model fit function
+
+Then, the method that is called to fit a model is:
+```{python}
+model.fit(network, n_epochs, batch_size, lr_z=1e-3, lr_beta=1e-7, threshold = None)
+```
+ - `n_epochs` the number of iterations in the gradient ascent procedure.
+
+ - `batch_size` the number of nodes to be used in the mini-batch procedure.
+
+ - `lr_Z` and `lr_beta` are the learning rates for the positions parameters and for the intercept, respectively.
+
+ - `threshold` stop the algorithm early if this threshold is hit.
 
 The function automatically writes all the relevant __output__ in a folder named `'output_distance'` or `'output_projection'`, whichever is appropriate.
 
