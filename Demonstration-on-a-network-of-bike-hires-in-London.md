@@ -6,4 +6,4 @@ Many interactions happen around 9am and 5pm, and most interactions happen betwee
 
 Visualization of the distance `CLPM`:
 
-[![video_app_bikes](https://drive.google.com/uc?export=view&id=1qHOK_cIbDsKToKgDrMOQlOFoopVMXpjH)](https://drive.google.com/file/d/1KrKhPl33CpiN4XBLa6OhB3jZ7B_po9-x/view?usp=sharing)
+[![video_app_bikes](https://drive.google.com/file/d/1euZam1X1pppZ4060mDJufFTbvpOt78uY)](https://drive.google.com/file/d/1KrKhPl33CpiN4XBLa6OhB3jZ7B_po9-x/view?usp=sharing)
