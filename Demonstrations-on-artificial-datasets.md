@@ -18,7 +18,7 @@ In all time intervals, the first node is a **hub**, meaning that it has high rat
 
 | Visualization of the projection `CLPM`: | Visualization of the distance `CLPM`: |
 | -------------- | -------------- |
-| [![video_sim_1_proj](https://drive.google.com/uc?export=view&id=1e4QeYTHerUfn027GgTmV5NEcocLWSc8F)](https://drive.google.com/file/d/1O4ocHzNfHcdSV66N-tu95rdq75RDiCgz/view?usp=sharing) | [![video_sim_1_dist](https://drive.google.com/uc?export=view&id=1ltDcNNktG7UCmz_DIPHRKOPx2KF37hst)](https://drive.google.com/file/d/1BgyZ52kpkkiKZ57Yyjfq9EkZG5B9Yzjo/view?usp=sharing) |
+| [![video_sim_1_proj](https://drive.google.com/file/d/1-kFegEDK0e7o7C_g0KlNu-ieXOIvTN21)](https://drive.google.com/file/d/1O4ocHzNfHcdSV66N-tu95rdq75RDiCgz/view?usp=sharing) | [![video_sim_1_dist](https://drive.google.com/file/d/1gvrApTtoymtmX0hHupWz-CbbQLkY6-eY)](https://drive.google.com/file/d/1BgyZ52kpkkiKZ57Yyjfq9EkZG5B9Yzjo/view?usp=sharing) |
 
 # Example 2
 
@@ -26,7 +26,7 @@ In the second example, we use again a **community structure**. In this case, we 
 
 | Visualization of the projection `CLPM`: | Visualization of the distance `CLPM`: |
 | -------------- | -------------- |
-| [![video_sim_2_proj](https://drive.google.com/uc?export=view&id=1eH3VJqw4CIlzuqt8VYFY4BVGiR5MQbnR)](https://drive.google.com/file/d/1rXOnt5KpMaY63vMIPdATmceU1GmlZC8M/view?usp=sharing) | [![video_sim_2_dist](https://drive.google.com/uc?export=view&id=1cE3EkXdInj7WQ-jhgqOeY6hsUAkEDOjo)](https://drive.google.com/file/d/1qe_h-jhwE8MfVw3EQVMAPIUjR0s-mot6/view?usp=sharing) |
+| [![video_sim_2_proj](https://drive.google.com/file/d/151N364vkF9EcUiRLhP37aSpLtwelYNbZ)](https://drive.google.com/file/d/1rXOnt5KpMaY63vMIPdATmceU1GmlZC8M/view?usp=sharing) | [![video_sim_2_dist](https://drive.google.com/file/d/1FLdp1e_rYBZaSpRsuzVMW9RfxkiQ-Ix9)](https://drive.google.com/file/d/1qe_h-jhwE8MfVw3EQVMAPIUjR0s-mot6/view?usp=sharing) |
 
 # Example 3
 
@@ -34,4 +34,4 @@ In this example, the interaction data is created according to the distance `CLPM
 
 | Visualization of the projection `CLPM`: | Visualization of the distance `CLPM`: |
 | -------------- | -------------- |
-| [![video_sim_3_proj](https://drive.google.com/uc?export=view&id=12pVbT2jpyPA_n2SLFy9XuF22pUgY2dOm)](https://drive.google.com/file/d/1gvrApTtoymtmX0hHupWz-CbbQLkY6-eY/view?usp=sharing) | [![video_sim_3_dist](https://drive.google.com/uc?export=view&id=1zOsCWaRoheXzsBuETIpzR7VavxFmiDce)](https://drive.google.com/file/d/17-niQZWCOa_TornsQ673P9I7OmDDbadf/view?usp=sharing) |
+| [![video_sim_3_proj](https://drive.google.com/file/d/1XJoC3oj_Zsx_A4HFNrSbWtscsq7NvvVK)](https://drive.google.com/file/d/1gvrApTtoymtmX0hHupWz-CbbQLkY6-eY/view?usp=sharing) | [![video_sim_3_dist](https://drive.google.com/file/d/19Ek5FNimiUbYxhnlJYYDE53JNRQb_y4-)](https://drive.google.com/file/d/17-niQZWCOa_TornsQ673P9I7OmDDbadf/view?usp=sharing) |
