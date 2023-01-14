@@ -6,11 +6,11 @@ The __statistical model__ assumes that the nodes of the network move along traje
 
 Conditionally on the positions and trajectories of the nodes in the latent space, the interaction data is created. There are two mechanisms that are considered:
 
-* __Projection model__: the rate of interaction between two nodes is determined by the _dot product_ of their positions, at each time. A large dot product value gives frequent interactions. In this model, the latent positions are constrained to the first quadrant of the space.
+* __Projection model__: the rate of interaction between two nodes is determined by the _dot product_ of their positions, at each time. A large dot product value gives frequent interactions. 
 
-* __Distance model__: the rate of interaction between two nodes is determined by the _Euclidean distance_ between their positions, at each time. A small distance gives frequent interactions, whereas nodes located far apart from each other will not interact as much.
+* __Distance model__: the rate of interaction between two nodes is determined by the _Euclidean distance_ between their positions, at each time. A small distance gives frequent interactions, whereas nodes located far apart from each other will interact less frequently, or not at all.
 
 # Inference
 
-The `CLPM` algorithm infers the latent positions and trajectories of the nodes from the list of all interactions. The algorithm is completely written in Python and uses the library `pytorch` to perform _gradient descent_ on a _penalized negative log-likelihood function_.
+The `CLPM` algorithm infers the latent positions and trajectories of the nodes from the list of all interactions. The algorithm is completely written in Python and uses the library `pytorch` to perform _stochastic gradient descent_ on a _penalized negative log-likelihood function_.
 
