@@ -2,7 +2,7 @@ You can find below a very brief overview of the original statistical model that 
 
 # Generative process for the interaction data
 
-The __statistical model__ assumes that the nodes of the network move along trajectories in a 2-dimensional Euclidean latent space. The trajectories are _piece-wise linear_: this means that the nodes move along a straight line, but occasionally change direction and velocity. These change-points are simultaneous for all nodes and are equally spaced over time. A _penalization_ term is included so that nodes tend to minimize their movements: this makes the results more interpretable.
+The __statistical model__ assumes that the nodes of the network move along trajectories in a 2-dimensional Euclidean latent space. The trajectories are _piece-wise linear_: this means that the nodes move along a straight line, but occasionally change direction and velocity. These change-points are simultaneous for all nodes and are equally spaced over time. A _penalization_ term is included so that nodes tend to minimize their movements over time: this makes the results more interpretable.
 
 Conditionally on the positions and trajectories of the nodes in the latent space, the interaction data is created. There are two mechanisms that are considered:
 
