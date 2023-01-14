@@ -23,15 +23,15 @@ model = ModelCLPM(network, n_change_points, model_type, penalty, verbose)
 
 Then, the method that is called to fit a model is:
 ```{python}
-model.fit(network, n_epochs, batch_size, lr_z=1e-3, lr_beta=1e-7, threshold = None)
+model.fit(network, n_epochs, batch_size, lr_z=1e-3, lr_beta=1e-7, grad_clip_value=1e+100)
 ```
- - `n_epochs` the number of iterations in the gradient ascent procedure.
+ - `n_epochs` the number of iterations in the stochastic gradient descent procedure.
 
  - `batch_size` the number of nodes to be used in the mini-batch procedure.
 
- - `lr_Z` and `lr_beta` are the learning rates for the positions parameters and for the intercept, respectively.
+ - `lr_z` and `lr_beta` are the learning rates for the positions parameters and for the intercept, respectively.
 
- - `threshold` stop the algorithm early if this threshold is hit.
+ - `grad_clip_value` this can be used to avoid loss function becoming NaN, due to exploding gradients. Set to a lower value if needed, however convergence may be compromised if value is too low.
 
 The function automatically writes all the relevant __output__ in a folder named `'output_distance'` or `'output_projection'`, whichever is appropriate.
 
@@ -40,16 +40,20 @@ The function automatically writes all the relevant __output__ in a folder named 
 The function that is called to create a video animation of the trajectories is:
 
 ```{python}
-ClpmPlot(model_type = 'distance', period = 1, frames_btw = 5, ...)
+model.create_animation()
 ```
 
- - `period` is the number of seconds corresponding to the time in-between any two consecutive change points. High values will make the video longer.
+A number of plotting options can be specified for this function. These are passed as a dictionary, with a specific function (before running `create_animation`). Some common parameters that you may want to set or tweak are the following:
 
- - `frames_btw` is the number of frames in the video that are used in-between any two consecutive change points. High values will make the video animation smoother.
+```{python}
+plot_opt = {"period": 1,# video time between two change points
+            "frames_btw": 30,# video frames between two change points
+            "nodes_to_track": [0, 3]}# nodes that you want to color differently
+model.def_plot_pars(plot_opt)
+```
 
-The other parameters are aesthetics and can be checked from the code itself.
+A full list of plotting parameters, and other available features (along with documentation), can be found in the CLPM class file.
 
-The function reads the model output directly from the relevant folders.
 
 
 # Some additional notes
@@ -74,4 +78,4 @@ Interactions are undirected and are assumed to be instantaneous.
 
 ## Change points
 
-These are equally spaced points in time that correspond to the moments when all the nodes may change direction and speed. A higher number of changepoints will give more flexibility to the trajectory of the nodes, but it will also increase computing times.
+These are equally spaced points in time that correspond to the moments when all the nodes may change direction and speed. A higher number of change points will give more flexibility to the trajectory of the nodes, but it will also increase computing times.
