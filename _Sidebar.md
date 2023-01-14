@@ -3,7 +3,7 @@
 
 ### [[Statistical model|Statistical-model]]
 
-### [[Using `CLPM`|Using-CLPM]]
+### [[Using CLPM|Using-CLPM]]
 
 ### [[Simulated data examples|Demonstrations-on-artificial-datasets]]
 
