@@ -1,7 +1,7 @@
 
 ### [Home](Home)
 
-### [Statistical model](Statistical-model)
+### [Statistical model][Statistical-model]
 
 ### [Using `CLPM`](Using-CLPM)
 
